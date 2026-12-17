@@ -1,0 +1,223 @@
+/* Smart Student Performance Prediction System — Educational Dashboard Styling */
+
+:root {
+    --navy: #1E3A5F;
+    --blue: #2563EB;
+    --teal: #0D9488;
+    --amber: #D97706;
+    --coral: #DC2626;
+    --bg-surface: #F8FAFC;
+    --border-color: #E2E8F0;
+    --text-main: #0F172A;
+    --text-muted: #475569;
+}
+
+.block-container {
+    padding-top: 1.5rem;
+    padding-bottom: 2.5rem;
+}
+
+.hero-banner {
+    background: linear-gradient(135deg, #1E3A5F 0%, #1D4ED8 60%, #0D9488 100%);
+    padding: 1.65rem 2rem;
+    border-radius: 14px;
+    color: #FFFFFF;
+    margin-bottom: 1.25rem;
+    box-shadow: 0 8px 20px rgba(30, 58, 95, 0.14);
+}
+
+.hero-banner h1 {
+    margin: 0;
+    font-size: 1.85rem;
+    font-weight: 700;
+    color: #FFFFFF;
+    letter-spacing: -0.01em;
+}
+
+.hero-banner p {
+    margin: 0.45rem 0 0 0;
+    font-size: 0.98rem;
+    color: #E2E8F0;
+    line-height: 1.5;
+}
+
+.kpi-card {
+    background-color: #FFFFFF;
+    border: 1px solid var(--border-color);
+    border-top: 4px solid var(--blue);
+    border-radius: 12px;
+    padding: 1rem 1.15rem;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+    margin-bottom: 0.75rem;
+}
+
+.kpi-card.teal {
+    border-top-color: var(--teal);
+}
+
+.kpi-card.amber {
+    border-top-color: var(--amber);
+}
+
+.kpi-label {
+    font-size: 0.76rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+    margin-bottom: 0.3rem;
+}
+
+.kpi-value {
+    font-size: 1.48rem;
+    font-weight: 700;
+    color: var(--text-main);
+    line-height: 1.2;
+}
+
+.kpi-sub {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    margin-top: 0.25rem;
+}
+
+.section-card {
+    background-color: #FFFFFF;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 1.15rem 1.3rem;
+    margin-bottom: 1rem;
+    color: var(--text-main);
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03);
+}
+
+.section-card h3 {
+    margin-top: 0;
+    color: var(--navy);
+    font-size: 1.08rem;
+}
+
+.section-card p,
+.section-card li,
+.section-card strong {
+    color: var(--text-main);
+}
+
+.status-pill {
+    display: inline-block;
+    padding: 0.35rem 0.95rem;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+
+.status-pass {
+    background-color: #CCFBF1;
+    color: #115E59;
+    border: 1px solid #99F6E4;
+}
+
+.status-support {
+    background-color: #FEF3C7;
+    color: #92400E;
+    border: 1px solid #FDE68A;
+}
+
+.rec-card {
+    background-color: #FFFFFF;
+    border: 1px solid var(--border-color);
+    border-left: 4px solid var(--blue);
+    border-radius: 10px;
+    padding: 0.9rem 1.1rem;
+    margin-bottom: 0.7rem;
+}
+
+.rec-card.high {
+    border-left-color: var(--coral);
+}
+
+.rec-card.medium {
+    border-left-color: var(--amber);
+}
+
+.rec-card.reinforcement {
+    border-left-color: var(--teal);
+}
+
+.rec-meta {
+    font-size: 0.76rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    margin-bottom: 0.2rem;
+}
+
+.rec-title {
+    font-weight: 700;
+    color: var(--navy);
+    font-size: 0.98rem;
+    margin-bottom: 0.25rem;
+}
+
+.rec-body {
+    color: #334155;
+    font-size: 0.91rem;
+    line-height: 1.45;
+}
+
+.disclaimer-box {
+    background-color: #EFF6FF;
+    border: 1px solid #BFDBFE;
+    border-left: 5px solid var(--navy);
+    border-radius: 10px;
+    padding: 0.85rem 1.1rem;
+    color: #1E3A8A;
+    font-size: 0.9rem;
+    margin: 0.75rem 0 1.1rem 0;
+}
+
+.caption-note {
+    background-color: #F8FAFC;
+    border-left: 3px solid #94A3B8;
+    padding: 0.55rem 0.9rem;
+    border-radius: 0 8px 8px 0;
+    font-size: 0.88rem;
+    color: #334155;
+    margin-top: 0.2rem;
+    margin-bottom: 1.1rem;
+}
+
+.page-guide-box {
+    background-color: #F0FDF4;
+    border: 1px solid #BBF7D0;
+    border-left: 4px solid var(--teal);
+    border-radius: 10px;
+    padding: 0.75rem 1rem;
+    color: #14532D;
+    font-size: 0.91rem;
+    margin-bottom: 1rem;
+}
+
+.sidebar-summary-card {
+    background-color: #F8FAFC;
+    border: 1px solid var(--border-color);
+    border-left: 4px solid var(--teal);
+    border-radius: 10px;
+    padding: 0.75rem 0.85rem;
+    font-size: 0.86rem;
+    color: var(--text-main);
+    margin: 0.4rem 0;
+}
+
+.workflow-strip {
+    background-color: #FFFFFF;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 0.65rem 1rem;
+    font-size: 0.86rem;
+    color: var(--navy);
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 1rem;
+}
